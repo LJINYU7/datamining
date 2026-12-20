@@ -1,0 +1,7 @@
+﻿"drug_a","drug_b","common_target_ids","common_target_names","n_common_targets"
+"clozapine","haloperidol","CHEMBL287;CHEMBL613288;CHEMBL2095200;CHEMBL1907610;CHEMBL339;CHEMBL273;CHEMBL2093870;CHEMBL2094111","Sigma non-opioid intracellular receptor 1;Sigma 2 receptor;Serotonin 2 (5-HT2) receptor;Adrenergic receptor alpha-1;D(2) dopamine receptor;5-hydroxytryptamine receptor 1A;Adrenergic receptor alpha","8"
+"risperidone","olanzapine","CHEMBL322;CHEMBL265;CHEMBL339","5-hydroxytryptamine receptor 2A;D(1A) dopamine receptor;D(2) dopamine receptor","3"
+"risperidone","haloperidol","CHEMBL339;CHEMBL2093870;CHEMBL1907610","D(2) dopamine receptor;Serotonin 2 (5-HT2) receptor;Adrenergic receptor alpha-1","3"
+"clozapine","olanzapine","CHEMBL2095200;CHEMBL217;CHEMBL339","Serotonin 2 (5-HT2) receptor;D(2) dopamine receptor","3"
+"clozapine","risperidone","CHEMBL1907610;CHEMBL339;CHEMBL2093870","Adrenergic receptor alpha-1;D(2) dopamine receptor;Serotonin 2 (5-HT2) receptor","3"
+"olanzapine","haloperidol","CHEMBL2095200;CHEMBL339","Serotonin 2 (5-HT2) receptor;D(2) dopamine receptor","2"

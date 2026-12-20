@@ -1,0 +1,7 @@
+﻿"drug_a","drug_b","ctd_common_eps_genes","chembl_common_core_targets","chembl_core_target_ids","combined_candidate_score"
+"Clozapine","Risperidone","3","3","CHEMBL1907610;CHEMBL339;CHEMBL2093870","6"
+"Risperidone","Haloperidol","2","3","CHEMBL339;CHEMBL2093870;CHEMBL1907610","5"
+"Clozapine","Haloperidol","2","3","CHEMBL1907610;CHEMBL339;CHEMBL2093870","5"
+"Risperidone","Olanzapine","3","2","CHEMBL322;CHEMBL339","5"
+"Clozapine","Olanzapine","3","1","CHEMBL339","4"
+"Olanzapine","Haloperidol","2","1","CHEMBL339","3"

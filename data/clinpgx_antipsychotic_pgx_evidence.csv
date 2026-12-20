@@ -1,0 +1,5 @@
+drug,gene_or_variant,phenotype_or_note,evidence_level,source,access_date
+olanzapine,HTR2A rs6313,increased risk of weight gain; toxicity category; directionality not specified,Level 3,ClinPGx record surfaced through Open Targets,2026-12-19
+risperidone,CYP2D6,variant phenotype may affect exposure and adverse-effect risk according to DPWG synthesis,Guideline-level external evidence,DPWG antipsychotic gene-drug guideline,2026-12-19
+haloperidol,CYP2D6,variant phenotype may affect exposure and adverse-effect risk according to DPWG synthesis,Guideline-level external evidence,DPWG antipsychotic gene-drug guideline,2026-12-19
+clozapine,CYP1A2,genetic contribution to exposure is possible but non-genetic induction/inhibition is important,Context only,DPWG antipsychotic gene-drug guideline,2026-12-19

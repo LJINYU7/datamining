@@ -1,0 +1,7 @@
+﻿"drug_a","drug_b","common_disease_ids","n_common_disease_nodes"
+"Clozapine","Risperidone","MESH:D009069;MESH:D019956","2"
+"Clozapine","Olanzapine","MESH:D009069;MESH:D019956","2"
+"Clozapine","Haloperidol","MESH:D009069;MESH:D019956","2"
+"Risperidone","Olanzapine","MESH:D009069;MESH:D019956","2"
+"Risperidone","Haloperidol","MESH:D009069;MESH:D019956","2"
+"Olanzapine","Haloperidol","MESH:D009069;MESH:D019956","2"

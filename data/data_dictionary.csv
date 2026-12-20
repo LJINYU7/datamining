@@ -1,0 +1,11 @@
+file,source,download_or_access_date,purpose,important_fields
+clozapine_chembl_activities.csv,ChEMBL compound CHEMBL42,2026-12-19,Full Clozapine bioactivity and assay export,Molecule ChEMBL ID; Standard Type; Standard Value; Assay ChEMBL ID; Target ChEMBL ID; Target Name; Assay Organism; Document ChEMBL ID
+risperidone_chembl_activities.csv,ChEMBL compound CHEMBL85,2026-12-19,Full Risperidone bioactivity and assay export,Molecule ChEMBL ID; Standard Type; Standard Value; Assay ChEMBL ID; Target ChEMBL ID; Target Name; Assay Organism; Document ChEMBL ID
+olanzapine_chembl_activities.csv,ChEMBL compound CHEMBL715,2026-12-19,Full Olanzapine bioactivity and assay export,Molecule ChEMBL ID; Standard Type; Standard Value; Assay ChEMBL ID; Target ChEMBL ID; Target Name; Assay Organism; Document ChEMBL ID
+haloperidol_chembl_activities.csv,ChEMBL compound CHEMBL54,2026-12-19,Full Haloperidol bioactivity and assay export,Molecule ChEMBL ID; Standard Type; Standard Value; Assay ChEMBL ID; Target ChEMBL ID; Target Name; Assay Organism; Document ChEMBL ID
+ctd_antipsychotic_chemical_gene_interactions.tsv,Comparative Toxicogenomics Database,2026-12-19,CTD chemical-gene interaction rows for the four drugs,Chemical; Chemical ID; Gene Symbol; Gene ID; Organism; Interaction Actions; PubMed ID
+ctd_antipsychotic_eps_disease_matches.tsv,Comparative Toxicogenomics Database,2026-12-19,CTD disease rows matching movement-disorder terms,Chemical; Disease; Disease ID; Relationship; Organism; Gene; PubMed ID
+core_eps_target_mapping.csv,ChEMBL target records linked to UniProt/gene symbols,2026-12-19,Target normalization for D2; 5-HT2; and alpha-1 receptor groups,ChEMBL target ID; Component accession; Gene symbol; Component description
+string_eps_core_network.tsv,STRING v12.5 functional association network,2026-12-19,Protein-network context for DRD2; HTR2A; and HTR2C,STRING IDs; preferred protein names; species; combined score; evidence-channel scores
+clinpgx_antipsychotic_pgx_evidence.csv,ClinPGx and external pharmacogenomics guidance,2026-12-19,Context for individual variation in antipsychotic response and adverse effects,Drug; gene/variant; phenotype; evidence level; source
+kegg_reactome_eps_pathways.csv,KEGG and Reactome,2026-12-20,Pathway and curated reaction context for EPS-core proteins,Database; gene; identifier; pathway/entity; description; source

@@ -1,0 +1,54 @@
+chemical_name,chemical_id,cas_rn,gene_symbol,gene_id,gene_or_protein,organism,taxonomy_id,interaction_description,interaction_actions,pmid
+Clozapine,D003024,5786-21-0,DRD2,1813,protein,Homo sapiens,9606,Clozapine binds to DRD2 protein,affects^binding,11997696|1352677
+Clozapine,D003024,5786-21-0,DRD2,1813,gene,Homo sapiens,9606,[Clozapine co-treated with DRD2 gene polymorphism] results in increased secretion of PRL protein,affects^cotreatment|increases^secretion,15286066
+Clozapine,D003024,5786-21-0,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene affects the susceptibility to Clozapine,affects^response to substance,15830237
+Clozapine,D003024,5786-21-0,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene polymorphism affects the susceptibility to Clozapine,affects^response to substance,16278074
+Clozapine,D003024,5786-21-0,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene SNP results in increased susceptibility to Clozapine,increases^response to substance,20375926
+Clozapine,D003024,5786-21-0,HTR2A,3356,protein,Homo sapiens,9606,Clozapine analog binds to HTR2A protein,affects^binding,11997696
+Clozapine,D003024,5786-21-0,HTR2A,3356,protein,Homo sapiens,9606,Clozapine binds to and results in decreased activity of HTR2A protein,affects^binding|decreases^activity,16314884|20521326
+Clozapine,D003024,5786-21-0,HTR2A,3356,protein,Homo sapiens,9606,Clozapine binds to HTR2A protein,affects^binding,11997696|16983399|7520908
+Clozapine,D003024,5786-21-0,HTR2A,3356,protein,Homo sapiens,9606,Clozapine inhibits the reaction [Ketanserin binds to HTR2A protein],affects^binding|decreases^reaction,16314884
+Clozapine,D003024,5786-21-0,HTR2A,3356,gene,Homo sapiens,9606,HTR2A gene SNP results in increased susceptibility to Clozapine,increases^response to substance,16314884
+Clozapine,D003024,5786-21-0,HTR2A,3356,protein,Homo sapiens,9606,HTR2A protein affects the susceptibility to Clozapine,affects^response to substance,16314884
+Clozapine,D003024,5786-21-0,HTR2C,3358,protein,Homo sapiens,9606,Clozapine binds to HTR2C protein,affects^binding,16983399
+Clozapine,D003024,5786-21-0,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene polymorphism affects the susceptibility to Clozapine,affects^response to substance,19142101|19142110
+Clozapine,D003024,5786-21-0,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene SNP affects the susceptibility to Clozapine,affects^response to substance,15635667
+Clozapine,D003024,5786-21-0,HTR2C,3358,promoter,Homo sapiens,9606,HTR2C promoter SNP affects the susceptibility to Clozapine,affects^response to substance,12668355
+Clozapine,D003024,5786-21-0,HTR2C,3358,protein,Homo sapiens,9606,HTR2C protein affects the susceptibility to Clozapine,affects^response to substance,19142101
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,DRD2 protein binds to Haloperidol,affects^binding,14552778
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,DRD2 protein binds to Haloperidol analog,affects^binding,14552778
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,Haloperidol affects the activity of DRD2 protein,affects^activity,23611293
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,Haloperidol binds to DRD2 protein,affects^binding,11997696|20361897
+Haloperidol,D006220,52-86-8,DRD2,1813,mRNA,Homo sapiens,9606,Haloperidol results in increased expression of DRD2 mRNA,increases^expression,20730801
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,Haloperidol results in increased expression of DRD2 protein,increases^expression,20730801
+Haloperidol,D006220,52-86-8,DRD2,1813,mRNA,Homo sapiens,9606,Thioctic Acid inhibits the reaction [Haloperidol results in increased expression of DRD2 mRNA],decreases^reaction|increases^expression,20730801
+Haloperidol,D006220,52-86-8,DRD2,1813,protein,Homo sapiens,9606,Thioctic Acid inhibits the reaction [Haloperidol results in increased expression of DRD2 protein],decreases^reaction|increases^expression,20730801
+Haloperidol,D006220,52-86-8,HTR2A,3356,protein,Homo sapiens,9606,Haloperidol binds to HTR2A protein,affects^binding,7520908
+Olanzapine,D000077152,,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene SNP results in increased susceptibility to Olanzapine,increases^response to substance,20375926
+Olanzapine,D000077152,,DRD2,1813,intron,Homo sapiens,9606,DRD2 intron SNP results in increased susceptibility to Olanzapine,increases^response to substance,21187413
+Olanzapine,D000077152,,DRD2,1813,protein,Homo sapiens,9606,Olanzapine affects the activity of DRD2 protein,affects^activity,10482380
+Olanzapine,D000077152,,DRD2,1813,protein,Homo sapiens,9606,Olanzapine binds to DRD2 protein,affects^binding,10831489|20361897
+Olanzapine,D000077152,,DRD2,1813,protein,Homo sapiens,9606,Olanzapine results in decreased activity of DRD2 protein,decreases^activity,11198054
+Olanzapine,D000077152,,HTR2A,3356,protein,Homo sapiens,9606,Olanzapine binds to and results in decreased activity of HTR2A protein,affects^binding|decreases^activity,20521326
+Olanzapine,D000077152,,HTR2A,3356,protein,Homo sapiens,9606,Olanzapine binds to HTR2A protein,affects^binding,16983399
+Olanzapine,D000077152,,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene polymorphism affects the susceptibility to Olanzapine,affects^response to substance,19142110
+Olanzapine,D000077152,,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene polymorphism results in increased susceptibility to Olanzapine,increases^response to substance,19434072
+Olanzapine,D000077152,,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene SNP affects the susceptibility to Olanzapine,affects^response to substance,15666332
+Olanzapine,D000077152,,HTR2C,3358,protein,Homo sapiens,9606,HTR2C protein affects the susceptibility to Olanzapine,affects^response to substance,19434072
+Olanzapine,D000077152,,HTR2C,3358,protein,Homo sapiens,9606,Olanzapine binds to HTR2C protein,affects^binding,16983399
+Risperidone,D018967,106266-06-2,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene polymorphism affects the susceptibility to Risperidone,affects^response to substance,21869689
+Risperidone,D018967,106266-06-2,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene polymorphism results in increased susceptibility to Risperidone,increases^response to substance,19339912
+Risperidone,D018967,106266-06-2,DRD2,1813,gene,Homo sapiens,9606,DRD2 gene SNP results in increased susceptibility to Risperidone,increases^response to substance,20375926
+Risperidone,D018967,106266-06-2,DRD2,1813,protein,Homo sapiens,9606,DRD2 protein results in increased susceptibility to Risperidone,increases^response to substance,21869689
+Risperidone,D018967,106266-06-2,DRD2,1813,protein,Homo sapiens,9606,Risperidone binds to and results in decreased activity of DRD2 protein,affects^binding|decreases^activity,19910723
+Risperidone,D018967,106266-06-2,DRD2,1813,protein,Homo sapiens,9606,Risperidone binds to DRD2 protein,affects^binding,10831489|15710053|16513859|18058087|19640686|20361897|22967779|8804920
+Risperidone,D018967,106266-06-2,HTR2A,3356,gene,Homo sapiens,9606,HTR2A gene polymorphism affects the reaction [Risperidone results in increased expression of PRL protein],affects^reaction|increases^expression,19997080
+Risperidone,D018967,106266-06-2,HTR2A,3356,gene,Homo sapiens,9606,HTR2A gene SNP results in increased susceptibility to Risperidone,increases^response to substance,16314884
+Risperidone,D018967,106266-06-2,HTR2A,3356,protein,Homo sapiens,9606,HTR2A protein affects the susceptibility to Risperidone,affects^response to substance,16314884
+Risperidone,D018967,106266-06-2,HTR2A,3356,protein,Homo sapiens,9606,HTR2A protein results in increased susceptibility to Risperidone,increases^response to substance,19997080
+Risperidone,D018967,106266-06-2,HTR2A,3356,protein,Homo sapiens,9606,Risperidone binds to and results in decreased activity of HTR2A protein,affects^binding|decreases^activity,16314884
+Risperidone,D018967,106266-06-2,HTR2A,3356,protein,Homo sapiens,9606,Risperidone binds to HTR2A protein,affects^binding,7520908
+Risperidone,D018967,106266-06-2,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene polymorphism affects the reaction [Risperidone results in increased expression of PRL protein],affects^reaction|increases^expression,19997080
+Risperidone,D018967,106266-06-2,HTR2C,3358,gene,Homo sapiens,9606,HTR2C gene polymorphism affects the susceptibility to Risperidone,affects^response to substance,19142101
+Risperidone,D018967,106266-06-2,HTR2C,3358,protein,Homo sapiens,9606,HTR2C protein affects the susceptibility to Risperidone,affects^response to substance,19142101
+Risperidone,D018967,106266-06-2,HTR2C,3358,protein,Homo sapiens,9606,HTR2C protein results in increased susceptibility to Risperidone,increases^response to substance,19997080

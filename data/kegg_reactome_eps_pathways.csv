@@ -1,0 +1,11 @@
+database,gene,identifier,pathway_or_entity,description,source,access_date
+KEGG,DRD2,hsa:1813,hsa04080,Neuroactive ligand-receptor interaction,KEGG human gene entry,2026-12-20
+KEGG,DRD2,hsa:1813,hsa04024,cAMP signaling pathway,KEGG human gene entry,2026-12-20
+KEGG,DRD2,hsa:1813,hsa04728,Dopaminergic synapse,KEGG human gene entry,2026-12-20
+KEGG,HTR2A,hsa:3356,hsa04020,Calcium signaling pathway,KEGG human gene entry,2026-12-20
+KEGG,HTR2A,hsa:3356,hsa04080,Neuroactive ligand-receptor interaction,KEGG human gene entry,2026-12-20
+KEGG,HTR2A,hsa:3356,hsa04082,Neuroactive ligand signaling,KEGG human gene entry,2026-12-20
+KEGG,HTR2A,hsa:3356,hsa04726,Serotonergic synapse,KEGG human gene entry,2026-12-20
+Reactome,DRD2,P14416,R-HSA-390651,Dopamine receptors,Reactome/UniProt cross-reference,2026-12-20
+Reactome,DRD2,P14416,R-HSA-390816,DRD2 at the plasma membrane in GPCR signaling,Reactome pathway entity,2026-12-20
+Reactome,HTR2A,P28223,R-HSA-390947,HTR2A at the plasma membrane in G alpha(q) signaling,Reactome pathway entity,2026-12-20

@@ -1,0 +1,59 @@
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069	marker/mechanism	Homo sapiens^9606				10495056|1527237|19995222|8629881|9617515
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069	marker/mechanism	Sapajus apella^9515				10435384
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069	therapeutic	Homo sapiens^9606				11120422|11712627|15965227|1675900|20523875|7578666|7969212
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069	therapeutic	Rattus norvegicus^10116				17306893
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			ADORA2A	4.50		26526685
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			ARC	4.50		20298714
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			CRH	4.50		21618986
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			DRD1	4.50		6858777
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			DRD2	4.50		6858777
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			DRD3	4.50		12535962
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			FOSB	4.50		10600402
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			IGF1	4.50		33035625
+Clozapine	D003024	5786-21-0	Movement Disorders	MESH:D009069			NRG1	4.50		22226049
+Clozapine	D003024	5786-21-0	Stereotypic Movement Disorder	MESH:D019956	therapeutic	Rattus norvegicus^10116				9137910
+Clozapine	D003024	5786-21-0	Stereotypic Movement Disorder	MESH:D019956			CRH	3.51		1914160
+Clozapine	D003024	5786-21-0	Stereotypic Movement Disorder	MESH:D019956			OXT	3.51		18775368
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism	Cebus^9513				408858
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism	Homo sapiens^9606				14674056|15965227|1971459|22153973|6934716|7578666|8676147|9714272|984060
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism	Mus musculus^10090				15728856
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism	Rattus norvegicus^10116				10670778|11383552|12010767|17513028|17530160|18022680|19444377|3657380|7570355|7857587|8904651|9631956
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism	Sapajus apella^9515				39307|8103465
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	marker/mechanism					17069804|9175906
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	therapeutic	Homo sapiens^9606				1096218|284201|2880362
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069	therapeutic	Mus musculus^10090				4058245|874471|9095340
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			ACHE	4.55		19628251
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			ADORA2A	4.55		26526685
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			ARC	4.55		20298714
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			CNR1	4.55		10802025
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			CRH	4.55		21618986
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			DRD1	4.55		6858777
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			DRD2	4.55		6858777
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			DRD3	4.55		12535962
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			FOSB	4.55		10600402
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			NRG1	4.55		22226049
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			OPRM1	4.55		20298714
+Haloperidol	D006220	52-86-8	Movement Disorders	MESH:D009069			PDYN	4.55		20298714
+Haloperidol	D006220	52-86-8	Stereotypic Movement Disorder	MESH:D019956	marker/mechanism	Mus musculus^10090				19298320
+Haloperidol	D006220	52-86-8	Stereotypic Movement Disorder	MESH:D019956	marker/mechanism	Rattus norvegicus^10116				15985714
+Haloperidol	D006220	52-86-8	Stereotypic Movement Disorder	MESH:D019956	therapeutic	Rattus norvegicus^10116				1686815|6539708|7846194|8627534
+Haloperidol	D006220	52-86-8	Stereotypic Movement Disorder	MESH:D019956			CRH	3.07		1914160
+Haloperidol	D006220	52-86-8	Tardive Dyskinesia	MESH:D000071057	marker/mechanism	Mus musculus^10090				30217539
+Haloperidol	D006220	52-86-8	Tardive Dyskinesia	MESH:D000071057	marker/mechanism	Rattus norvegicus^10116				40719277
+Olanzapine	D000077152		Movement Disorders	MESH:D009069	marker/mechanism	Homo sapiens^9606				10518183|10584679|12447030|15641877|19681008
+Olanzapine	D000077152		Movement Disorders	MESH:D009069	therapeutic	Rattus norvegicus^10116				11425506
+Olanzapine	D000077152		Movement Disorders	MESH:D009069			DRD1	3.31		6858777
+Olanzapine	D000077152		Movement Disorders	MESH:D009069			DRD2	3.31		6858777
+Olanzapine	D000077152		Movement Disorders	MESH:D009069			DRD3	3.31		12535962
+Olanzapine	D000077152		Stereotypic Movement Disorder	MESH:D019956	therapeutic	Rattus norvegicus^10116				15358981
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069	marker/mechanism	Homo sapiens^9606				15641867|19302830|8610833
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069	therapeutic	Homo sapiens^9606				9579290
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069			CRH	6.12		21618986
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069			DRD1	6.12		6858777
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069			DRD2	6.12		6858777
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069			DRD3	6.12		12535962
+Risperidone	D018967	106266-06-2	Movement Disorders	MESH:D009069			NRG1	6.12		22226049
+Risperidone	D018967	106266-06-2	Stereotypic Movement Disorder	MESH:D019956	therapeutic	Homo sapiens^9606				18775368
+Risperidone	D018967	106266-06-2	Stereotypic Movement Disorder	MESH:D019956	therapeutic	Mus musculus^10090				20662826
+Risperidone	D018967	106266-06-2	Stereotypic Movement Disorder	MESH:D019956	therapeutic	Rattus norvegicus^10116				15358981
+Risperidone	D018967	106266-06-2	Stereotypic Movement Disorder	MESH:D019956			CRH	3.46		1914160
